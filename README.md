@@ -1,3 +1,6 @@
+# Grupo
+- Julia Beatriz Miranda, Heitor Santos do Carmos, Lucas Eduardo Carneiro Cota, Paula Raphisa Mendes  
+
 # 🚧 Problema
 
 Torcedores enfrentam dificuldades durante os jogos:
